@@ -1,0 +1,88 @@
+{
+  "checked": "2026-12-08",
+  "note": "Summaries of public rules, not legal advice. Verify with the MLS and broker.",
+  "boards": [
+    {
+      "board": "ARMLS",
+      "state": "Arizona",
+      "rule": "Rule 8.23",
+      "on_the_image": "The Flexmls \"Digitally Altered\" watermark is required on the photo. The older ARMLS \"Virtually Staged\" watermark is no longer approved.",
+      "original_photo_required": "Yes",
+      "original_photo_placement": "Upload the original directly before or after the watermarked version.",
+      "also_required": "Videos and virtual tours need the ARMLS watermark or \"Digitally Altered\" in the description. A violation is a $200 fine; fines were waived during the June-November 2026 education phase and are enforced from December 2026.",
+      "source_url": "https://armls.com/digitally-altered-media"
+    },
+    {
+      "board": "CRMLS",
+      "state": "California",
+      "rule": "Rule 11.5.2",
+      "on_the_image": "\"Photo Modified,\" \"Virtually Staged,\" \"Digitally Altered,\" \"AI Altered,\" or a similar term, visible on the image.",
+      "original_photo_required": "Yes",
+      "original_photo_placement": "Display the unaltered image immediately before or after the altered one.",
+      "also_required": "Effective January 1, 2026, after AB 723. Real-property elements (walls, windows, cabinetry, flooring, paint, hardscape, landscape, facade, fixtures, floor plans) cannot be altered unless the property will be improved to match at close as part of the listed price.",
+      "source_url": "https://www.crmls.org"
+    },
+    {
+      "board": "CVR MLS",
+      "state": "Virginia",
+      "rule": "Section 5.8.2",
+      "on_the_image": "\"VIRTUALLY STAGED\" or similar language, clearly and conspicuously on the photograph.",
+      "original_photo_required": "Yes",
+      "original_photo_placement": "Include an unaltered photograph of substantially the same view.",
+      "also_required": "Disclose it in the REMARKS field. An altered photo may not conceal a material defect, misstate the property's dimensions, show an impossible condition, or change elements outside the owner's control, including off-site structures and the actual view.",
+      "source_url": "https://resourcecenter.cvrmls.com/article-5-listing-procedures/5-8-2-virtual-staging/"
+    }
+  ],
+  "states": [
+    {
+      "state": "California",
+      "rule": "Bus. & Prof. Code §10140.8 (AB 723)",
+      "what_it_means_for_a_staged_photo": "Effective January 1, 2026. An altered image in advertising must be labeled and displayed with the unaltered original."
+    },
+    {
+      "state": "Wisconsin",
+      "rule": "Wis. Stat. §452.136(1m) (2025 Act 69)",
+      "what_it_means_for_a_staged_photo": "Effective January 1, 2027. Prohibits false or misleading representations of a property; a disclosure does not cure an ad that still misleads."
+    },
+    {
+      "state": "Virginia",
+      "rule": "18VAC135-20-190(B)(3)",
+      "what_it_means_for_a_staged_photo": "Advertising must be truthful and not misleading. CVR MLS Section 5.8.2 adds the MLS-level wording."
+    },
+    {
+      "state": "Arizona",
+      "rule": "A.A.C. R4-28-502(C)",
+      "what_it_means_for_a_staged_photo": "No false or misleading advertising. ARMLS Rule 8.23 adds the watermark and fine schedule."
+    },
+    {
+      "state": "Florida",
+      "rule": "Fla. Admin. Code r. 61J2-10.025(1)",
+      "what_it_means_for_a_staged_photo": "Ads must be truthful and not misleading."
+    },
+    {
+      "state": "Illinois",
+      "rule": "225 ILCS 454/20-20(9)",
+      "what_it_means_for_a_staged_photo": "Advertisements may not be misleading or deceptive."
+    },
+    {
+      "state": "Washington",
+      "rule": "RCW 18.85.361(2)",
+      "what_it_means_for_a_staged_photo": "Advertising must be truthful and not misleading."
+    },
+    {
+      "state": "Texas",
+      "rule": "22 TAC §535.155(d)",
+      "what_it_means_for_a_staged_photo": "Advertising must not be misleading."
+    },
+    {
+      "state": "New York",
+      "rule": "19 NYCRR 175.25(c)(9)",
+      "what_it_means_for_a_staged_photo": "Advertising may not be misleading. A November 2025 DOS trend alert addressed AI-altered listing images."
+    },
+    {
+      "state": "North Carolina",
+      "rule": "G.S. 93A-6(a)(1)",
+      "what_it_means_for_a_staged_photo": "Licensees may not use misleading advertising. A January 2026 NCREC bulletin addressed virtual staging."
+    }
+  ]
+}
